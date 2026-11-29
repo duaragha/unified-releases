@@ -22,9 +22,17 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.234",
+          "date": "2026-11-29T03:14:38.000Z",
+          "localizedDescription": "Agent status messages update live in Telegram threads: edits stay in their topic, don't ping you, and expanded quotes stay open.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/v0.1.0-alpha.257/Unified-0.1.0-alpha.257-ios-unsigned.ipa",
+          "size": 18550584,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.231",
           "date": "2026-11-25T15:32:33.000Z",
-          "localizedDescription": "Videos keep playing: the next one starts on its own, a stalled one picks up by itself, reacting or replying no longer stops it, and 2\u00d7 sound starts clean.",
+          "localizedDescription": "Videos keep playing: the next one starts on its own, a stalled one picks up by itself, reacting or replying no longer stops it, and 2× sound starts clean.",
           "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/mobile-v0.1.231/Unified-0.1.231-ios-unsigned.ipa",
           "size": 18550468,
           "minOSVersion": "16.4"
