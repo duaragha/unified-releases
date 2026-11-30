@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.236",
+          "date": "2026-11-30T05:30:49.000Z",
+          "localizedDescription": "Dictate up to 15 minutes in one take. A full voice-note store asks you to retry instead of failing.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/v0.1.0-alpha.259/Unified-0.1.0-alpha.259-ios-unsigned.ipa",
+          "size": 18550661,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.235",
           "date": "2026-11-30T05:00:57.000Z",
           "localizedDescription": "Telegram threads follow Telegram's order and drop deleted ones. Long voice notes send instead of failing as too large.",
