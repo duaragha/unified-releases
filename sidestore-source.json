@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.238",
+          "date": "2026-11-30T15:03:55.000Z",
+          "localizedDescription": "Settings descriptions are one short line.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/v0.1.0-alpha.261/Unified-0.1.0-alpha.261-ios-unsigned.ipa",
+          "size": 18557635,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.237",
           "date": "2026-11-30T14:46:33.000Z",
           "localizedDescription": "Reels and videos shared with a caption play in the chat. Reactions apply the moment you pick them.",
