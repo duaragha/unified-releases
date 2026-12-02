@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.240",
+          "date": "2026-12-02T00:23:52.000Z",
+          "localizedDescription": "Deleting a chat no longer stalls syncing; the iPhone recovers from a bad sync instead of looping.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/v0.1.0-alpha.263/Unified-0.1.0-alpha.263-ios-unsigned.ipa",
+          "size": 18556506,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.238",
           "date": "2026-11-30T15:03:55.000Z",
           "localizedDescription": "Settings descriptions are one short line.",
