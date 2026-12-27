@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.250",
+          "date": "2026-12-27T05:54:16.038000+00:00",
+          "localizedDescription": "Unified iOS 0.1.250.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/mobile-v0.1.250/Unified-0.1.250-ios-unsigned.ipa",
+          "size": 18717968,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.249",
           "date": "2026-12-27T05:17:22.250000+00:00",
           "localizedDescription": "Snapchat joins your inbox: sign in from the desktop, then chats, photos and snaps arrive like any other network. It is new and has not been used with a real account yet. The GIF picker has a History tab and shares your GIPHY key across devices. Voice notes play to the end, restoring old history no longer raises reaction alerts, and a full disk no longer signs the computer out.",
@@ -136,7 +144,7 @@
         {
           "version": "0.1.231",
           "date": "2026-11-25T15:32:33.000Z",
-          "localizedDescription": "Videos keep playing: the next one starts on its own, a stalled one picks up by itself, reacting or replying no longer stops it, and 2× sound starts clean.",
+          "localizedDescription": "Videos keep playing: the next one starts on its own, a stalled one picks up by itself, reacting or replying no longer stops it, and 2\u00d7 sound starts clean.",
           "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/mobile-v0.1.231/Unified-0.1.231-ios-unsigned.ipa",
           "size": 18550468,
           "minOSVersion": "16.4"
