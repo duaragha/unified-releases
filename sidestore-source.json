@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.252",
+          "date": "2026-12-29T23:53:04.392477+00:00",
+          "localizedDescription": "WhatsApp calls can now show the iPhone's own call screen, also when the phone is locked.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/mobile-v0.1.252/Unified-0.1.252-ios-unsigned.ipa",
+          "size": 18661877,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.251",
           "date": "2026-12-27T07:01:24.511000+00:00",
           "localizedDescription": "Unified can show LinkedIn chats and read-only InMail from a configured private bridge. Desktop sign-in supports verification codes and approval in the LinkedIn app. LinkedIn remains unavailable until the private connector is enabled.",
