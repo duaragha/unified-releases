@@ -22,6 +22,14 @@
       "screenshots": [],
       "versions": [
         {
+          "version": "0.1.254",
+          "date": "2027-01-01T22:14:50.269000+00:00",
+          "localizedDescription": "Unified iOS 0.1.254.",
+          "downloadURL": "https://github.com/duaragha/unified-releases/releases/download/mobile-v0.1.254/Unified-0.1.254-ios-unsigned.ipa",
+          "size": 18759664,
+          "minOSVersion": "16.4"
+        },
+        {
           "version": "0.1.253",
           "date": "2027-01-01T14:10:38.585000+00:00",
           "localizedDescription": "Unified iOS 0.1.253.",
